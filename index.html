@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<!-- Шрифты start-->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<!-- Шрифты end-->
+		<!-- Swiper start -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+		<!-- Swiper end -->
+		<!-- галерея  -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"
+		/>
+		<script src="js/main.js" defer></script>
+		<!-- defer атрибут что будет загружаться в конце -->
+		<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+	</head>
+	<body>
+		<div class="layout mb-75">
+			<div class="container">
+				<div class="header">
+					<div class="logo">
+						<a href="index.html" class="logo__link">
+							<img src="images/img/logo.png" alt="logo" />
+						</a>
+					</div>
+
+					<button class="mobil__button">
+						<span class="mobil__line">
+							<span></span>
+							<span></span>
+							<span></span>
+						</span>
+						<span class="mobil__text">Меню</span>
+					</button>
+
+					<nav class="menu">
+						<ul class="menu__items">
+							<div class="mobil__menu-close">
+								<i class="bx bx-x"></i>
+							</div>
+							<li class="menu__item menu--active">
+								<a href="#" class="menu__link">О нас</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Услуги и цены</a>
+							</li>
+							<li class="menu__item">
+								<a href="#photo" class="menu__link">Фотоальбом</a>
+							</li>
+							<li class="menu__item">
+								<a href="#kontakt" class="menu__link">Контакты</a>
+							</li>
+						</ul>
+					</nav>
+					<div class="btn__box">
+						<div class="number">
+							<span class="phone__icons">
+								<svg
+									width="16"
+									height="16"
+									viewBox="0 0 16 16"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										fill-rule="evenodd"
+										clip-rule="evenodd"
+										d="M1.88541 0.510194C2.06038 0.335474 2.27048 0.199938 2.50179 0.112565C2.7331 0.0251932 2.98033 -0.0120195 3.22711 0.00339337C3.47389 0.0188063 3.71457 0.0864929 3.93321 0.201968C4.15185 0.317442 4.34346 0.478068 4.49533 0.673201L6.29027 2.97931C6.61926 3.40233 6.73526 3.95335 6.60526 4.47338L6.05828 6.66348C6.03 6.77691 6.03153 6.89573 6.06272 7.0084C6.0939 7.12107 6.15369 7.22376 6.23628 7.30651L8.6932 9.76362C8.77603 9.84638 8.87889 9.90627 8.99174 9.93746C9.1046 9.96866 9.2236 9.97009 9.33718 9.94163L11.5261 9.3946C11.7827 9.33044 12.0506 9.32545 12.3094 9.38003C12.5682 9.4346 12.8112 9.5473 13.0201 9.70962L15.326 11.5037C16.155 12.1487 16.231 13.3738 15.489 14.1148L14.455 15.1489C13.715 15.8889 12.6091 16.2139 11.5781 15.8509C8.93937 14.9224 6.54354 13.4116 4.56833 11.4307C2.58768 9.45562 1.07705 7.05995 0.148466 4.42137C-0.213522 3.39133 0.111467 2.28428 0.851444 1.54424L1.88541 0.510194Z"
+										fill="#008139"
+									/>
+								</svg>
+							</span>
+							<a href="tel:+70000000000" class="phone__link">+7 (000) 000-00-00</a>
+						</div>
+						<p class="phone__text">Ежедневно 9:00 – 22:00</p>
+					</div>
+				</div>
+				<div class="banner__box">
+					<div class="banner__content">
+						<div class="banner__title">
+							Окунитесь в мир
+							<br />
+							лошадей вместе с нами
+						</div>
+						<div class="banner__text">
+							<p>
+								Уроки верховой езды, фотосессии и мероприятия в частном конном клубе
+								<span>г.&nbsp;Санкт-Петербург</span>
+							</p>
+						</div>
+						<div class="button__box">
+							<button class="banner__button button-def ModOpen">записаться</button>
+						</div>
+					</div>
+					<div class="banner__images">
+						<img src="images/img/banner_img.webp" alt="" />
+					</div>
+				</div>
+			</div>
+			<div class="clouds"></div>
+		</div>
+
+		<section class="about mb120">
+			<div class="container-average">
+				<div class="about__title title-base">О нашем клубе</div>
+				<div class="about__grid">
+					<div class="about__items about__items--img">
+						<div class="about__img">
+							<img src="images/img/about.webp" alt="" />
+						</div>
+					</div>
+					<div class="about__items about__items--content about__items--grid">
+						<div class="about__item">
+							<span class="about__number">1100+</span>
+							<h3 class="about__subtitle">
+								Довольный посетителей
+								<br />
+								за последний год
+							</h3>
+						</div>
+						<div class="about__item">
+							<span class="about__number">50+</span>
+							<h3 class="about__subtitle">
+								Проведенных мероприятий
+								<br />
+								за 6 месяцев
+							</h3>
+						</div>
+						<div class="about__item">
+							<span class="about__number">20+</span>
+							<h3 class="about__subtitle">
+								Выпущенных
+								<br />
+								профессиональных
+								<br />
+								спортсменов за 1 год
+							</h3>
+						</div>
+						<div class="about__item">
+							<span class="about__number">15+</span>
+							<h3 class="about__subtitle">
+								Регулярный занятий
+								<br />
+								в неделю с профессиональными
+								<br />
+								наставниками
+							</h3>
+						</div>
+					</div>
+					<div class="about__items about__items--text">
+						<div class="about__text">
+							<p>
+								Занятия проводятся индивидуально и в группах, стоимость также будет зависеть от
+								ваших навыков и умений. Более выгодные условия предусмотрены для регулярных занятий
+								при покупке абонементов. Для тех, кто хочет отточить своё мастерство, разработаны
+								программы по специализации (конкур, выездка и другие), участие в соревнованиях и
+								чемпионатах. Для самых маленьких любителей лошадей действуют пони-клубы, где ребята
+								учатся ухаживать за животными и ездить на милых и добрых пони.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="why-choose mb-100">
+			<div class="container">
+				<div class="why-choose__box">
+					<div class="why-choose__title title-base">Направления клуба</div>
+					<div class="why-choose__text text-base">Подзаголовок блока</div>
+				</div>
+
+				<div class="why-choose__content">
+					<div class="why-choose__items">
+						<div class="why-choose__item">
+							<div class="why-choose__image">
+								<img src="images/img/why-choose/choose-1.webp" alt="" width="80" height="81" />
+							</div>
+							<div class="why-choose__subtitle">Удобное расположение</div>
+							<div class="why-choose__description">
+								<p>
+									Мы находимся недалеко от автостанции «Восточный» чтобы вам было удобно добираться
+								</p>
+							</div>
+						</div>
+						<div class="why-choose__item">
+							<div class="why-choose__image">
+								<img src="images/img/why-choose/choose-2.webp" alt="" width="113" height="86" />
+							</div>
+							<div class="why-choose__subtitle">Обеденная зона</div>
+							<div class="why-choose__description">
+								<p>
+									Имеется столовая, чтобы Вы могли перекусить и немного отдохнуть. Бесплатно чай,
+									кофе, печенки.
+								</p>
+							</div>
+						</div>
+						<div class="why-choose__item">
+							<div class="why-choose__image">
+								<img src="images/img/why-choose/choose-3.webp" alt="" width="56" height="83" />
+							</div>
+							<div class="why-choose__subtitle">Профессиональные тренера</div>
+							<div class="why-choose__description">
+								<p>
+									Наши преподаватели имеют награды в конном спорте, и отличные отзывы среди наших
+									учеников
+								</p>
+							</div>
+						</div>
+						<div class="why-choose__item">
+							<div class="why-choose__image">
+								<img src="images/img/why-choose/choose-4.webp" alt="" width="111" height="110" />
+							</div>
+							<div class="why-choose__subtitle">Бесплатная парковка</div>
+							<div class="why-choose__description">
+								<p>
+									У нас имеется просторная парковка, чтобы вы могли без проблем припарковать свой
+									автомобиль
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="directions mb-150">
+			<div class="directions__bg"></div>
+			<div class="container">
+				<div class="directions__box">
+					<div class="directions__descriptions title-base">Направления клуба</div>
+					<div class="directions__subtitle text-base">Подзаголовок блока</div>
+				</div>
+				<div class="directions__items">
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-1.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Уроки верховой езды</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>Уроки профессиональной верховой езды для любителей и начинающих</p>
+							</div>
+						</div>
+					</div>
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-2.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Прогулки верхом с тренером</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>
+									Тренировка клиентов, подготовка к занятиям конным спортом на профессиональном
+									уровне под руководством опытных теннеров
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-3.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Фотосессии</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>Уроки профессиональной верховой езды для любителей и начинающих</p>
+							</div>
+						</div>
+					</div>
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-4.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Прогулки верхом с тренером</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>
+									Тренировка клиентов, подготовка к занятиям конным спортом на профессиональном
+									уровне под руководством опытных теннеров
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-5.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Фотосессии</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>Уроки профессиональной верховой езды для любителей и начинающих</p>
+							</div>
+						</div>
+					</div>
+					<div class="directions__item">
+						<div class="directions__img">
+							<img src="images/img/directions/directions-6.webp" alt="" />
+						</div>
+						<div class="directions__content">
+							<div class="directions__title">Прогулки верхом с тренером</div>
+							<div class="directions__line"></div>
+							<div class="directions__text">
+								<p>
+									Тренировка клиентов, подготовка к занятиям конным спортом на профессиональном
+									уровне под руководством опытных теннеров
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="directions__btn">
+					<button class="directions__button button-def ModOpen">записаться</button>
+				</div>
+				<div class="clouds"></div>
+			</div>
+		</section>
+
+		<section class="visitors mb-150" id="photo">
+			<div class="visitors__title title-base mb-70">Наши посетители</div>
+
+			<div class="gallery-wrapper">
+				<div class="swiper swiper-top">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide s1">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-1.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-1.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide s2">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-2.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-2.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide s3">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-3.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-3.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide s4">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-4.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-4.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide s5">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-5.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-5.webp" alt="" />
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="swiper swiper-bottom">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide b1">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-6.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-6.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide b2">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-7.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-7.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide b3">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-8.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-8.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide b4">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-9.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-9.webp" alt="" />
+							</a>
+						</div>
+						<div class="swiper-slide b5">
+							<a
+								class="zoom-link"
+								href="images/img/visitors_slider/slid-10.webp"
+								data-fancybox="gallery"
+								data-caption="Описание фото 1"
+							>
+								<img src="images/img/visitors_slider/slid-10.webp" alt="" />
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="horses mb-150">
+			<div class="container">
+				<div class="horses__box mb-70">
+					<div class="horse__title title-base">Наши лошади</div>
+				</div>
+				<div class="swiper mySwiper horsesSwiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="horses__img">
+								<img src="images/img/horses/slid-1.webp" alt="" />
+							</div>
+							<div class="horses__content">
+								<div class="horses__subtitle">Юджин</div>
+								<div class="horses__line"></div>
+								<div class="horses__text">
+									Уроки профессиональной верховой езды для любителей и начинающих
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="horses__img">
+								<img src="images/img/horses/slid-2.webp" alt="" />
+							</div>
+							<div class="horses__content">
+								<div class="horses__subtitle">Мелисса</div>
+								<div class="horses__line"></div>
+								<div class="horses__text">
+									Уроки профессиональной верховой езды для любителей и начинающих
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="horses__img">
+								<img src="images/img/horses/slid-3.webp" alt="" />
+							</div>
+							<div class="horses__content">
+								<div class="horses__subtitle">Циан</div>
+								<div class="horses__line"></div>
+								<div class="horses__text">
+									Уроки профессиональной верховой езды для любителей и начинающих
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="horses__img">
+								<img src="images/img/horses/slid-4.webp" alt="" />
+							</div>
+							<div class="horses__content">
+								<div class="horses__subtitle">Хесана</div>
+								<div class="horses__line"></div>
+								<div class="horses__text">
+									Уроки профессиональной верховой езды для любителей и начинающих
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="horses__img">
+								<img src="images/img/horses/slid-5.webp" alt="" />
+							</div>
+							<div class="horses__content">
+								<div class="horses__subtitle">Жазель</div>
+								<div class="horses__line"></div>
+								<div class="horses__text">
+									Уроки профессиональной верховой езды для любителей и начинающих
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="horses__controls">
+					<div class="horses__prev">
+						<svg
+							width="9"
+							height="15"
+							viewBox="0 0 9 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M3.27231 7.5L9 1.6664L7.36385 0L0 7.5L7.36385 15L9 13.3336L3.27231 7.5Z"
+								fill="#6A5300"
+							/>
+						</svg>
+					</div>
+					<div class="horses-pagination"></div>
+					<div class="horses__next">
+						<svg
+							width="9"
+							height="15"
+							viewBox="0 0 9 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M5.72769 7.5L0 1.6664L1.63615 0L9 7.5L1.63615 15L0 13.3336L5.72769 7.5Z"
+								fill="#6A5300"
+							/>
+						</svg>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="questions mb-150">
+			<div class="clouds__top">
+				<!-- <img src="images/img/clouds__top.webp" alt="" /> -->
+			</div>
+			<div class="clouds__bottom">
+				<!-- <img src="images/img/clouds__bottom.webp" alt="" /> -->
+			</div>
+
+			<div class="container">
+				<div class="questions__items">
+					<div class="questions__item">
+						<div class="questions__img">
+							<img src="images/img/questions_img.webp" alt="" />
+						</div>
+					</div>
+					<div class="questions__item">
+						<div class="questions__form">
+							<div class="questions__form-title">Отвечаем на вопросы</div>
+							<div class="questions__form-text">
+								Мы ответим на все ваши вопросы по телефону, или вы можете записаться на
+								<span>бесплатное</span>
+								пробное занятие
+							</div>
+							<form action="" class="form" novalidate>
+								<div class="input__group">
+									<span class="input__error">Вводите цифры</span>
+									<label class="visually-hidden" for="username">Ваше имя</label>
+									<input
+										class="input__form input"
+										name="username"
+										id="username"
+										type="text"
+										placeholder="Ваше имя"
+									/>
+								</div>
+
+								<div class="input__group">
+									<span class="input__error">Вводите буквы</span>
+									<label class="visually-hidden" for="telefone">Ваш телефон</label>
+									<input
+										class="input__form input"
+										id="phone"
+										name="phone"
+										type="tel"
+										placeholder="Ваш телефон"
+										required
+									/>
+								</div>
+
+								<div class="form__button">
+									<button class="button__form button-def" type="submit">Задать вопрос</button>
+								</div>
+
+								<div class="input__checkbox">
+									<input type="checkbox" id="checkbox" required />
+									<label for="checkbox">
+										Даю согласие на
+										<a href="#" class="input__link">обработку данных</a>
+									</label>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="clients mb-150">
+			<div class="container">
+				<div class="clients__title title-base mb-70">О нас говорят клиенты</div>
+				<div class="clients__group">
+					<div class="swiper mySwiper clientsSwiper">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="clients__box">
+									<div class="clients__text">
+										<p>
+											Развивает силу, гибкость и координацию всадника; Выпрямляется осанка и
+											повышается стрессоустойчивость; Общение с лошадью лечит умственные отклонения.
+										</p>
+										<div class="button__group">
+											<button
+												class="clients__button"
+												data-full="	Развивает силу, гибкость и координацию всадника; Выпрямляется осанка и
+												повышается стрессоустойчивость; Общение с лошадью лечит умственные отклонения.
+												Занятия верховой ездой оказывают комплексное воздействие на организм: это не только развивает силу, гибкость и координацию всадника, но и задействует глубокие группы мышц, которые сложно проработать в обычном зале. В процессе тренировок естественным образом выпрямляется осанка и повышается стрессоустойчивость, так как необходимость удерживать баланс и контролировать крупное животное требует предельной концентрации и внутреннего спокойствия."
+											>
+												<span class="button__label">Подробнее</span>
+												<svg
+													class="icons"
+													width="13"
+													height="6"
+													viewBox="0 0 13 6"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.5 0.5L6.5 5.5L12.5 0.5"
+														stroke="#008139"
+														stroke-linecap="round"
+														stroke-linejoin="round"
+													/>
+												</svg>
+											</button>
+										</div>
+									</div>
+									<div class="clients__user">
+										<div class="client__items">
+											<div class="clients__item">
+												<div class="clients__img">
+													<img src="images/img/user-1.webp" alt="" />
+												</div>
+												<div class="clients__box-text">
+													<div class="clients__subtitle">Константин Сюткин</div>
+													<div class="clients__social">
+														<a href="#" class="clients__social-link" title="В Контакте">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M3.33982 0C2.4551 0.00344753 1.60761 0.356427 0.982019 0.982019C0.356427 1.60761 0.00344753 2.4551 0 3.33982V14.6602C0.00344753 15.5449 0.356427 16.3924 0.982019 17.018C1.60761 17.6436 2.4551 17.9966 3.33982 18H14.6602C15.5449 17.9966 16.3924 17.6436 17.018 17.018C17.6436 16.3924 17.9966 15.5449 18 14.6602V3.33982C17.9966 2.4551 17.6436 1.60761 17.018 0.982019C16.3924 0.356427 15.5449 0.00344753 14.6602 0H3.33982ZM3.33982 1.63636H14.6602C15.6093 1.63636 16.3636 2.39073 16.3636 3.33982V14.6602C16.3636 15.6093 15.6093 16.3636 14.6602 16.3636H3.33982C3.11572 16.365 2.89358 16.322 2.68627 16.2368C2.47896 16.1517 2.29061 16.0263 2.13215 15.8679C1.97368 15.7094 1.84826 15.521 1.76315 15.3137C1.67805 15.1064 1.63495 14.8843 1.63636 14.6602V3.33982C1.63636 2.39073 2.39073 1.63636 3.33982 1.63636ZM8.77009 5.91545C8.16873 5.90973 7.65736 5.91545 7.37018 6.05618C7.17791 6.14946 7.03145 6.35973 7.12064 6.36955C7.23273 6.38591 7.48473 6.43991 7.61973 6.62236C7.79155 6.85555 7.78582 7.38327 7.78582 7.38327C7.78582 7.38327 7.88155 8.83391 7.55182 9.01636C7.32518 9.14073 7.01509 8.88791 6.34418 7.73427C6.00218 7.14027 5.74364 6.48491 5.74364 6.48491C5.74364 6.48491 5.69455 6.363 5.60618 6.29918C5.49736 6.21982 5.34682 6.19364 5.34682 6.19364L3.74564 6.20345C3.74564 6.20345 3.50591 6.21327 3.42 6.31555C3.33982 6.41127 3.41345 6.59945 3.41345 6.59945C3.41345 6.59945 4.66609 9.53018 6.08482 11.007C7.38573 12.3627 8.86255 12.2727 8.86255 12.2727H9.53345C9.53345 12.2727 9.73473 12.2506 9.837 12.1418C9.93355 12.0395 9.93027 11.8473 9.93027 11.8473C9.93027 11.8473 9.91718 10.9497 10.3328 10.8155C10.7452 10.6871 11.2688 11.6845 11.8285 12.0682C12.2539 12.3586 12.5763 12.2948 12.5763 12.2948L14.0727 12.2727C14.0727 12.2727 14.8525 12.2245 14.4818 11.6075C14.4532 11.5601 14.2675 11.1543 13.3732 10.323C12.4331 9.45409 12.5583 9.59482 13.689 8.08936C14.3763 7.17218 14.6512 6.61255 14.5645 6.36955C14.4826 6.14291 13.977 6.20345 13.977 6.20345L12.2924 6.21327C12.2924 6.21327 12.168 6.19691 12.0755 6.25173C12.012 6.29894 11.9613 6.36141 11.9283 6.43336C11.9283 6.43336 11.6599 7.14273 11.3048 7.74736C10.557 9.01882 10.2535 9.08918 10.1324 9.00982C9.84764 8.82409 9.918 8.26773 9.918 7.875C9.918 6.63791 10.1062 6.12655 9.55391 5.99318C9.37145 5.94818 9.23727 5.91955 8.77091 5.91545H8.77009Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+														<a href="#" class="clients__social-link" title="Инстаграмм">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M9 6.3C8.28392 6.3 7.59716 6.58446 7.09081 7.09081C6.58446 7.59716 6.3 8.28392 6.3 9C6.3 9.71608 6.58446 10.4028 7.09081 10.9092C7.59716 11.4155 8.28392 11.7 9 11.7C9.71608 11.7 10.4028 11.4155 10.9092 10.9092C11.4155 10.4028 11.7 9.71608 11.7 9C11.7 8.28392 11.4155 7.59716 10.9092 7.09081C10.4028 6.58446 9.71608 6.3 9 6.3ZM9 4.5C10.1935 4.5 11.3381 4.97411 12.182 5.81802C13.0259 6.66193 13.5 7.80653 13.5 9C13.5 10.1935 13.0259 11.3381 12.182 12.182C11.3381 13.0259 10.1935 13.5 9 13.5C7.80653 13.5 6.66193 13.0259 5.81802 12.182C4.97411 11.3381 4.5 10.1935 4.5 9C4.5 7.80653 4.97411 6.66193 5.81802 5.81802C6.66193 4.97411 7.80653 4.5 9 4.5ZM14.85 4.275C14.85 4.57337 14.7315 4.85952 14.5205 5.0705C14.3095 5.28147 14.0234 5.4 13.725 5.4C13.4266 5.4 13.1405 5.28147 12.9295 5.0705C12.7185 4.85952 12.6 4.57337 12.6 4.275C12.6 3.97663 12.7185 3.69048 12.9295 3.4795C13.1405 3.26853 13.4266 3.15 13.725 3.15C14.0234 3.15 14.3095 3.26853 14.5205 3.4795C14.7315 3.69048 14.85 3.97663 14.85 4.275ZM9 1.8C6.7734 1.8 6.4098 1.8063 5.3739 1.8522C4.6683 1.8855 4.1949 1.98 3.7557 2.151C3.3651 2.3022 3.0834 2.4831 2.7837 2.7837C2.50201 3.05586 2.28542 3.38813 2.1501 3.7557C1.9791 4.1967 1.8846 4.6692 1.8522 5.3739C1.8054 6.3675 1.8 6.7149 1.8 9C1.8 11.2266 1.8063 11.5902 1.8522 12.6261C1.8855 13.3308 1.98 13.8051 2.1501 14.2434C2.3031 14.6349 2.4831 14.9166 2.7819 15.2154C3.0852 15.5178 3.3669 15.6987 3.7539 15.8481C4.1985 16.02 4.6719 16.1154 5.3739 16.1478C6.3675 16.1946 6.7149 16.2 9 16.2C11.2266 16.2 11.5902 16.1937 12.6261 16.1478C13.3299 16.1145 13.8042 16.02 14.2434 15.8499C14.6331 15.6978 14.9166 15.5169 15.2154 15.2181C15.5187 14.9148 15.6996 14.6331 15.849 14.2461C16.02 13.8024 16.1154 13.3281 16.1478 12.6261C16.1946 11.6325 16.2 11.2851 16.2 9C16.2 6.7734 16.1937 6.4098 16.1478 5.3739C16.1145 4.6701 16.02 4.1949 15.849 3.7557C15.7134 3.3885 15.4972 3.05636 15.2163 2.7837C14.9443 2.50186 14.612 2.28525 14.2443 2.1501C13.8033 1.9791 13.3299 1.8846 12.6261 1.8522C11.6325 1.8054 11.2851 1.8 9 1.8ZM9 0C11.4453 0 11.7504 0.00899995 12.7098 0.0539999C13.6683 0.0989999 14.3208 0.2493 14.895 0.4725C15.489 0.7011 15.9894 1.0107 16.4898 1.5102C16.9474 1.96011 17.3016 2.50433 17.5275 3.105C17.7498 3.6783 17.901 4.3317 17.946 5.2902C17.9883 6.2496 18 6.5547 18 9C18 11.4453 17.991 11.7504 17.946 12.7098C17.901 13.6683 17.7498 14.3208 17.5275 14.895C17.3022 15.496 16.948 16.0404 16.4898 16.4898C16.0398 16.9473 15.4956 17.3014 14.895 17.5275C14.3217 17.7498 13.6683 17.901 12.7098 17.946C11.7504 17.9883 11.4453 18 9 18C6.5547 18 6.2496 17.991 5.2902 17.946C4.3317 17.901 3.6792 17.7498 3.105 17.5275C2.50409 17.302 1.95977 16.9479 1.5102 16.4898C1.05247 16.04 0.698338 15.4957 0.4725 14.895C0.2493 14.3217 0.0989999 13.6683 0.0539999 12.7098C0.0117 11.7504 0 11.4453 0 9C0 6.5547 0.00899995 6.2496 0.0539999 5.2902C0.0989999 4.3308 0.2493 3.6792 0.4725 3.105C0.697713 2.50396 1.05192 1.95959 1.5102 1.5102C1.9599 1.05231 2.50419 0.698156 3.105 0.4725C3.6792 0.2493 4.3308 0.0989999 5.2902 0.0539999C6.2496 0.0117 6.5547 0 9 0Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="clients__box">
+									<div class="clients__text">
+										<p>
+											Позитивные эмоции, расслабление, чувство ответственности и даже некоторой
+											сказочности, сразу появляется красивая осанка, работают все группы мышц.
+										</p>
+										<div class="button__group">
+											<button
+												class="clients__button"
+												data-full="	Позитивные эмоции, расслабление, чувство ответственности и даже некоторой сказочности, сразу появляется красивая осанка, работают все группы мышц. Занятия верховой ездой дарят человеку уникальные позитивные эмоции и глубокое расслабление, позволяя полностью отвлечься от повседневной суеты. В процессе взаимодействия с животным у всадника развивается чувство ответственности и самодисциплина, а само нахождение в седле создает ощущение некоторой сказочности и единения с природой. Такой психологический комфорт в сочетании с физической нагрузкой эффективно развивает силу, гибкость и координацию, превращая каждую тренировку в путь к гармонии тела и духа."
+											>
+												<span class="button__label">Подробнее</span>
+												<svg
+													class="icons"
+													width="13"
+													height="6"
+													viewBox="0 0 13 6"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.5 0.5L6.5 5.5L12.5 0.5"
+														stroke="#008139"
+														stroke-linecap="round"
+														stroke-linejoin="round"
+													/>
+												</svg>
+											</button>
+										</div>
+									</div>
+									<div class="clients__user">
+										<div class="client__items">
+											<div class="clients__item">
+												<div class="clients__img">
+													<img src="images/img/user-2.webp" alt="" />
+												</div>
+												<div class="clients__box-text">
+													<div class="clients__subtitle">Валентина Сорокина</div>
+													<div class="clients__social">
+														<a href="#" class="clients__social-link" title="В Контакте">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M3.33982 0C2.4551 0.00344753 1.60761 0.356427 0.982019 0.982019C0.356427 1.60761 0.00344753 2.4551 0 3.33982V14.6602C0.00344753 15.5449 0.356427 16.3924 0.982019 17.018C1.60761 17.6436 2.4551 17.9966 3.33982 18H14.6602C15.5449 17.9966 16.3924 17.6436 17.018 17.018C17.6436 16.3924 17.9966 15.5449 18 14.6602V3.33982C17.9966 2.4551 17.6436 1.60761 17.018 0.982019C16.3924 0.356427 15.5449 0.00344753 14.6602 0H3.33982ZM3.33982 1.63636H14.6602C15.6093 1.63636 16.3636 2.39073 16.3636 3.33982V14.6602C16.3636 15.6093 15.6093 16.3636 14.6602 16.3636H3.33982C3.11572 16.365 2.89358 16.322 2.68627 16.2368C2.47896 16.1517 2.29061 16.0263 2.13215 15.8679C1.97368 15.7094 1.84826 15.521 1.76315 15.3137C1.67805 15.1064 1.63495 14.8843 1.63636 14.6602V3.33982C1.63636 2.39073 2.39073 1.63636 3.33982 1.63636ZM8.77009 5.91545C8.16873 5.90973 7.65736 5.91545 7.37018 6.05618C7.17791 6.14946 7.03145 6.35973 7.12064 6.36955C7.23273 6.38591 7.48473 6.43991 7.61973 6.62236C7.79155 6.85555 7.78582 7.38327 7.78582 7.38327C7.78582 7.38327 7.88155 8.83391 7.55182 9.01636C7.32518 9.14073 7.01509 8.88791 6.34418 7.73427C6.00218 7.14027 5.74364 6.48491 5.74364 6.48491C5.74364 6.48491 5.69455 6.363 5.60618 6.29918C5.49736 6.21982 5.34682 6.19364 5.34682 6.19364L3.74564 6.20345C3.74564 6.20345 3.50591 6.21327 3.42 6.31555C3.33982 6.41127 3.41345 6.59945 3.41345 6.59945C3.41345 6.59945 4.66609 9.53018 6.08482 11.007C7.38573 12.3627 8.86255 12.2727 8.86255 12.2727H9.53345C9.53345 12.2727 9.73473 12.2506 9.837 12.1418C9.93355 12.0395 9.93027 11.8473 9.93027 11.8473C9.93027 11.8473 9.91718 10.9497 10.3328 10.8155C10.7452 10.6871 11.2688 11.6845 11.8285 12.0682C12.2539 12.3586 12.5763 12.2948 12.5763 12.2948L14.0727 12.2727C14.0727 12.2727 14.8525 12.2245 14.4818 11.6075C14.4532 11.5601 14.2675 11.1543 13.3732 10.323C12.4331 9.45409 12.5583 9.59482 13.689 8.08936C14.3763 7.17218 14.6512 6.61255 14.5645 6.36955C14.4826 6.14291 13.977 6.20345 13.977 6.20345L12.2924 6.21327C12.2924 6.21327 12.168 6.19691 12.0755 6.25173C12.012 6.29894 11.9613 6.36141 11.9283 6.43336C11.9283 6.43336 11.6599 7.14273 11.3048 7.74736C10.557 9.01882 10.2535 9.08918 10.1324 9.00982C9.84764 8.82409 9.918 8.26773 9.918 7.875C9.918 6.63791 10.1062 6.12655 9.55391 5.99318C9.37145 5.94818 9.23727 5.91955 8.77091 5.91545H8.77009Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+														<a href="#" class="clients__social-link" title="Инстаграмм">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M9 6.3C8.28392 6.3 7.59716 6.58446 7.09081 7.09081C6.58446 7.59716 6.3 8.28392 6.3 9C6.3 9.71608 6.58446 10.4028 7.09081 10.9092C7.59716 11.4155 8.28392 11.7 9 11.7C9.71608 11.7 10.4028 11.4155 10.9092 10.9092C11.4155 10.4028 11.7 9.71608 11.7 9C11.7 8.28392 11.4155 7.59716 10.9092 7.09081C10.4028 6.58446 9.71608 6.3 9 6.3ZM9 4.5C10.1935 4.5 11.3381 4.97411 12.182 5.81802C13.0259 6.66193 13.5 7.80653 13.5 9C13.5 10.1935 13.0259 11.3381 12.182 12.182C11.3381 13.0259 10.1935 13.5 9 13.5C7.80653 13.5 6.66193 13.0259 5.81802 12.182C4.97411 11.3381 4.5 10.1935 4.5 9C4.5 7.80653 4.97411 6.66193 5.81802 5.81802C6.66193 4.97411 7.80653 4.5 9 4.5ZM14.85 4.275C14.85 4.57337 14.7315 4.85952 14.5205 5.0705C14.3095 5.28147 14.0234 5.4 13.725 5.4C13.4266 5.4 13.1405 5.28147 12.9295 5.0705C12.7185 4.85952 12.6 4.57337 12.6 4.275C12.6 3.97663 12.7185 3.69048 12.9295 3.4795C13.1405 3.26853 13.4266 3.15 13.725 3.15C14.0234 3.15 14.3095 3.26853 14.5205 3.4795C14.7315 3.69048 14.85 3.97663 14.85 4.275ZM9 1.8C6.7734 1.8 6.4098 1.8063 5.3739 1.8522C4.6683 1.8855 4.1949 1.98 3.7557 2.151C3.3651 2.3022 3.0834 2.4831 2.7837 2.7837C2.50201 3.05586 2.28542 3.38813 2.1501 3.7557C1.9791 4.1967 1.8846 4.6692 1.8522 5.3739C1.8054 6.3675 1.8 6.7149 1.8 9C1.8 11.2266 1.8063 11.5902 1.8522 12.6261C1.8855 13.3308 1.98 13.8051 2.1501 14.2434C2.3031 14.6349 2.4831 14.9166 2.7819 15.2154C3.0852 15.5178 3.3669 15.6987 3.7539 15.8481C4.1985 16.02 4.6719 16.1154 5.3739 16.1478C6.3675 16.1946 6.7149 16.2 9 16.2C11.2266 16.2 11.5902 16.1937 12.6261 16.1478C13.3299 16.1145 13.8042 16.02 14.2434 15.8499C14.6331 15.6978 14.9166 15.5169 15.2154 15.2181C15.5187 14.9148 15.6996 14.6331 15.849 14.2461C16.02 13.8024 16.1154 13.3281 16.1478 12.6261C16.1946 11.6325 16.2 11.2851 16.2 9C16.2 6.7734 16.1937 6.4098 16.1478 5.3739C16.1145 4.6701 16.02 4.1949 15.849 3.7557C15.7134 3.3885 15.4972 3.05636 15.2163 2.7837C14.9443 2.50186 14.612 2.28525 14.2443 2.1501C13.8033 1.9791 13.3299 1.8846 12.6261 1.8522C11.6325 1.8054 11.2851 1.8 9 1.8ZM9 0C11.4453 0 11.7504 0.00899995 12.7098 0.0539999C13.6683 0.0989999 14.3208 0.2493 14.895 0.4725C15.489 0.7011 15.9894 1.0107 16.4898 1.5102C16.9474 1.96011 17.3016 2.50433 17.5275 3.105C17.7498 3.6783 17.901 4.3317 17.946 5.2902C17.9883 6.2496 18 6.5547 18 9C18 11.4453 17.991 11.7504 17.946 12.7098C17.901 13.6683 17.7498 14.3208 17.5275 14.895C17.3022 15.496 16.948 16.0404 16.4898 16.4898C16.0398 16.9473 15.4956 17.3014 14.895 17.5275C14.3217 17.7498 13.6683 17.901 12.7098 17.946C11.7504 17.9883 11.4453 18 9 18C6.5547 18 6.2496 17.991 5.2902 17.946C4.3317 17.901 3.6792 17.7498 3.105 17.5275C2.50409 17.302 1.95977 16.9479 1.5102 16.4898C1.05247 16.04 0.698338 15.4957 0.4725 14.895C0.2493 14.3217 0.0989999 13.6683 0.0539999 12.7098C0.0117 11.7504 0 11.4453 0 9C0 6.5547 0.00899995 6.2496 0.0539999 5.2902C0.0989999 4.3308 0.2493 3.6792 0.4725 3.105C0.697713 2.50396 1.05192 1.95959 1.5102 1.5102C1.9599 1.05231 2.50419 0.698156 3.105 0.4725C3.6792 0.2493 4.3308 0.0989999 5.2902 0.0539999C6.2496 0.0117 6.5547 0 9 0Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="clients__box">
+									<div class="clients__text">
+										<p>
+											Плюсов до безумия много! Реакция, общение с животным, любовь, понимание,
+											взаимопонимание, терпение, здесь можно перечислять и перечислять очень много
+											всего!
+										</p>
+										<div class="button__group">
+											<button
+												class="clients__button"
+												data-full="	Плюсов до безумия много! Реакция, общение с животным, любовь, понимание, взаимопонимание, терпение, здесь можно перечислять и перечислять очень много всего! Занятия верховой ездой дарят человеку уникальные позитивные эмоции и глубокое расслабление, позволяя полностью отвлечься от повседневной суеты. В процессе взаимодействия с животным у всадника развивается чувство ответственности, а само нахождение в седле создает ощущение некоторой сказочности и гармонии. Плюсов здесь до безумия много: это и любовь, и понимание, и глубокое взаимопонимание между человеком и лошадью. Такая связь развивает силу, гибкость и координацию всадника, превращая каждую тренировку в увлекательный процесс самосовершенствования."
+											>
+												<span class="button__label">Подробнее</span>
+												<svg
+													class="icons"
+													width="13"
+													height="6"
+													viewBox="0 0 13 6"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.5 0.5L6.5 5.5L12.5 0.5"
+														stroke="#008139"
+														stroke-linecap="round"
+														stroke-linejoin="round"
+													/>
+												</svg>
+											</button>
+										</div>
+									</div>
+									<div class="clients__user">
+										<div class="client__items">
+											<div class="clients__item">
+												<div class="clients__img">
+													<img src="images/img/user-3.webp" alt="" />
+												</div>
+												<div class="clients__box-text">
+													<div class="clients__subtitle">Светлана Мирная</div>
+													<div class="clients__social">
+														<a href="#" class="clients__social-link" title="В Контакте">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M3.33982 0C2.4551 0.00344753 1.60761 0.356427 0.982019 0.982019C0.356427 1.60761 0.00344753 2.4551 0 3.33982V14.6602C0.00344753 15.5449 0.356427 16.3924 0.982019 17.018C1.60761 17.6436 2.4551 17.9966 3.33982 18H14.6602C15.5449 17.9966 16.3924 17.6436 17.018 17.018C17.6436 16.3924 17.9966 15.5449 18 14.6602V3.33982C17.9966 2.4551 17.6436 1.60761 17.018 0.982019C16.3924 0.356427 15.5449 0.00344753 14.6602 0H3.33982ZM3.33982 1.63636H14.6602C15.6093 1.63636 16.3636 2.39073 16.3636 3.33982V14.6602C16.3636 15.6093 15.6093 16.3636 14.6602 16.3636H3.33982C3.11572 16.365 2.89358 16.322 2.68627 16.2368C2.47896 16.1517 2.29061 16.0263 2.13215 15.8679C1.97368 15.7094 1.84826 15.521 1.76315 15.3137C1.67805 15.1064 1.63495 14.8843 1.63636 14.6602V3.33982C1.63636 2.39073 2.39073 1.63636 3.33982 1.63636ZM8.77009 5.91545C8.16873 5.90973 7.65736 5.91545 7.37018 6.05618C7.17791 6.14946 7.03145 6.35973 7.12064 6.36955C7.23273 6.38591 7.48473 6.43991 7.61973 6.62236C7.79155 6.85555 7.78582 7.38327 7.78582 7.38327C7.78582 7.38327 7.88155 8.83391 7.55182 9.01636C7.32518 9.14073 7.01509 8.88791 6.34418 7.73427C6.00218 7.14027 5.74364 6.48491 5.74364 6.48491C5.74364 6.48491 5.69455 6.363 5.60618 6.29918C5.49736 6.21982 5.34682 6.19364 5.34682 6.19364L3.74564 6.20345C3.74564 6.20345 3.50591 6.21327 3.42 6.31555C3.33982 6.41127 3.41345 6.59945 3.41345 6.59945C3.41345 6.59945 4.66609 9.53018 6.08482 11.007C7.38573 12.3627 8.86255 12.2727 8.86255 12.2727H9.53345C9.53345 12.2727 9.73473 12.2506 9.837 12.1418C9.93355 12.0395 9.93027 11.8473 9.93027 11.8473C9.93027 11.8473 9.91718 10.9497 10.3328 10.8155C10.7452 10.6871 11.2688 11.6845 11.8285 12.0682C12.2539 12.3586 12.5763 12.2948 12.5763 12.2948L14.0727 12.2727C14.0727 12.2727 14.8525 12.2245 14.4818 11.6075C14.4532 11.5601 14.2675 11.1543 13.3732 10.323C12.4331 9.45409 12.5583 9.59482 13.689 8.08936C14.3763 7.17218 14.6512 6.61255 14.5645 6.36955C14.4826 6.14291 13.977 6.20345 13.977 6.20345L12.2924 6.21327C12.2924 6.21327 12.168 6.19691 12.0755 6.25173C12.012 6.29894 11.9613 6.36141 11.9283 6.43336C11.9283 6.43336 11.6599 7.14273 11.3048 7.74736C10.557 9.01882 10.2535 9.08918 10.1324 9.00982C9.84764 8.82409 9.918 8.26773 9.918 7.875C9.918 6.63791 10.1062 6.12655 9.55391 5.99318C9.37145 5.94818 9.23727 5.91955 8.77091 5.91545H8.77009Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+														<a href="#" class="clients__social-link" title="Инстаграмм">
+															<svg
+																width="18"
+																height="18"
+																viewBox="0 0 18 18"
+																fill="none"
+																xmlns="http://www.w3.org/2000/svg"
+															>
+																<path
+																	d="M9 6.3C8.28392 6.3 7.59716 6.58446 7.09081 7.09081C6.58446 7.59716 6.3 8.28392 6.3 9C6.3 9.71608 6.58446 10.4028 7.09081 10.9092C7.59716 11.4155 8.28392 11.7 9 11.7C9.71608 11.7 10.4028 11.4155 10.9092 10.9092C11.4155 10.4028 11.7 9.71608 11.7 9C11.7 8.28392 11.4155 7.59716 10.9092 7.09081C10.4028 6.58446 9.71608 6.3 9 6.3ZM9 4.5C10.1935 4.5 11.3381 4.97411 12.182 5.81802C13.0259 6.66193 13.5 7.80653 13.5 9C13.5 10.1935 13.0259 11.3381 12.182 12.182C11.3381 13.0259 10.1935 13.5 9 13.5C7.80653 13.5 6.66193 13.0259 5.81802 12.182C4.97411 11.3381 4.5 10.1935 4.5 9C4.5 7.80653 4.97411 6.66193 5.81802 5.81802C6.66193 4.97411 7.80653 4.5 9 4.5ZM14.85 4.275C14.85 4.57337 14.7315 4.85952 14.5205 5.0705C14.3095 5.28147 14.0234 5.4 13.725 5.4C13.4266 5.4 13.1405 5.28147 12.9295 5.0705C12.7185 4.85952 12.6 4.57337 12.6 4.275C12.6 3.97663 12.7185 3.69048 12.9295 3.4795C13.1405 3.26853 13.4266 3.15 13.725 3.15C14.0234 3.15 14.3095 3.26853 14.5205 3.4795C14.7315 3.69048 14.85 3.97663 14.85 4.275ZM9 1.8C6.7734 1.8 6.4098 1.8063 5.3739 1.8522C4.6683 1.8855 4.1949 1.98 3.7557 2.151C3.3651 2.3022 3.0834 2.4831 2.7837 2.7837C2.50201 3.05586 2.28542 3.38813 2.1501 3.7557C1.9791 4.1967 1.8846 4.6692 1.8522 5.3739C1.8054 6.3675 1.8 6.7149 1.8 9C1.8 11.2266 1.8063 11.5902 1.8522 12.6261C1.8855 13.3308 1.98 13.8051 2.1501 14.2434C2.3031 14.6349 2.4831 14.9166 2.7819 15.2154C3.0852 15.5178 3.3669 15.6987 3.7539 15.8481C4.1985 16.02 4.6719 16.1154 5.3739 16.1478C6.3675 16.1946 6.7149 16.2 9 16.2C11.2266 16.2 11.5902 16.1937 12.6261 16.1478C13.3299 16.1145 13.8042 16.02 14.2434 15.8499C14.6331 15.6978 14.9166 15.5169 15.2154 15.2181C15.5187 14.9148 15.6996 14.6331 15.849 14.2461C16.02 13.8024 16.1154 13.3281 16.1478 12.6261C16.1946 11.6325 16.2 11.2851 16.2 9C16.2 6.7734 16.1937 6.4098 16.1478 5.3739C16.1145 4.6701 16.02 4.1949 15.849 3.7557C15.7134 3.3885 15.4972 3.05636 15.2163 2.7837C14.9443 2.50186 14.612 2.28525 14.2443 2.1501C13.8033 1.9791 13.3299 1.8846 12.6261 1.8522C11.6325 1.8054 11.2851 1.8 9 1.8ZM9 0C11.4453 0 11.7504 0.00899995 12.7098 0.0539999C13.6683 0.0989999 14.3208 0.2493 14.895 0.4725C15.489 0.7011 15.9894 1.0107 16.4898 1.5102C16.9474 1.96011 17.3016 2.50433 17.5275 3.105C17.7498 3.6783 17.901 4.3317 17.946 5.2902C17.9883 6.2496 18 6.5547 18 9C18 11.4453 17.991 11.7504 17.946 12.7098C17.901 13.6683 17.7498 14.3208 17.5275 14.895C17.3022 15.496 16.948 16.0404 16.4898 16.4898C16.0398 16.9473 15.4956 17.3014 14.895 17.5275C14.3217 17.7498 13.6683 17.901 12.7098 17.946C11.7504 17.9883 11.4453 18 9 18C6.5547 18 6.2496 17.991 5.2902 17.946C4.3317 17.901 3.6792 17.7498 3.105 17.5275C2.50409 17.302 1.95977 16.9479 1.5102 16.4898C1.05247 16.04 0.698338 15.4957 0.4725 14.895C0.2493 14.3217 0.0989999 13.6683 0.0539999 12.7098C0.0117 11.7504 0 11.4453 0 9C0 6.5547 0.00899995 6.2496 0.0539999 5.2902C0.0989999 4.3308 0.2493 3.6792 0.4725 3.105C0.697713 2.50396 1.05192 1.95959 1.5102 1.5102C1.9599 1.05231 2.50419 0.698156 3.105 0.4725C3.6792 0.2493 4.3308 0.0989999 5.2902 0.0539999C6.2496 0.0117 6.5547 0 9 0Z"
+																	fill="#8A8A8A"
+																/>
+															</svg>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="clients__controls">
+					<div class="clients__prev">
+						<svg
+							width="9"
+							height="15"
+							viewBox="0 0 9 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M3.27231 7.5L9 1.6664L7.36385 0L0 7.5L7.36385 15L9 13.3336L3.27231 7.5Z"
+								fill="#6A5300"
+							/>
+						</svg>
+					</div>
+					<div class="clients-pagination"></div>
+					<div class="clients__next">
+						<svg
+							width="9"
+							height="15"
+							viewBox="0 0 9 15"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								d="M5.72769 7.5L0 1.6664L1.63615 0L9 7.5L1.63615 15L0 13.3336L5.72769 7.5Z"
+								fill="#6A5300"
+							/>
+						</svg>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="contacts" id="kontakt">
+			<div class="contacts__map">
+				<a
+					href="https://yandex.ru/maps/24876/makiivka/house/ulitsa_lenina_23/Z04YfwFkTUICQFpifXxyeXhhYg==/?ll=37.964474%2C48.038426&utm_medium=mapframe&utm_source=maps&z=16.68"
+					style="color: #eee; font-size: 12px; position: absolute; top: 14px"
+				>
+					Улица Ленина, 23 — Яндекс Карты
+				</a>
+				<div class="contacts__map" id="yandex-map"></div>
+			</div>
+
+			<div class="contacts__content">
+				<div class="container">
+					<div class="contacts__card">
+						<h2 class="contacts__title">Контакты</h2>
+						<div class="contacts__line"></div>
+						<ul class="contacts__items">
+							<li class="contacts__item">
+								<span class="contacts__ions">
+									<img src="images/icons/map.svg" alt="" width="14" height="22" />
+								</span>
+								<a
+									href="https://yandex.ru/maps/?text=ул.%20Ленина,%2025,%20офис%2065"
+									target="_blank"
+									class="contacts__link"
+								>
+									ул. Ленина, 23, офис 65
+								</a>
+							</li>
+							<li class="contacts__item">
+								<span class="contacts__ions">
+									<img src="images/icons/tel.svg" alt="" width="19" height="19" />
+								</span>
+								<a href="tel:+74950000000" class="contacts__link">+7 (495) 000-00-00</a>
+							</li>
+							<li class="contacts__item">
+								<span class="contacts__ions">
+									<img src="images/icons/mail.svg" alt="" width="22" height="16" />
+								</span>
+								<a href="mailto:mail@somemail.com" class="contacts__link">mail@somemail.com</a>
+							</li>
+							<li class="contacts__item">
+								<span class="contacts__ions">
+									<img src="images/icons/clock.svg" alt="" width="20" height="20" />
+								</span>
+								<h2 class="contacts__subtitle">
+									Пн-Пт: 10:00 - 19:00 Сб: 10:00 - 17:00 Вс:&nbsp;выходной
+								</h2>
+							</li>
+						</ul>
+						<div class="contacts__social">
+							<a href="#" class="contacts__social-link" title="Инстаграмм">
+								<img class="contacts__social-icons" src="images/img/social/social-icons-1.webp" />
+							</a>
+
+							<a href="#" class="contacts__social-link" title="Ютуб">
+								<img class="contacts__social-icons" src="images/img/social/social-icons-2.webp" />
+							</a>
+
+							<a href="#" class="contacts__social-link" title="Ватсап">
+								<img class="contacts__social-icons" src="images/img/social/social-icons-3.webp" />
+							</a>
+
+							<a href="#" class="contacts__social-link" title="Вконтакте">
+								<img class="contacts__social-icons" src="images/img/social/social-icons-4.webp" />
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__top">
+					<div class="footer__logo">
+						<img src="images/img/footer-logo.webp" alt="" />
+					</div>
+
+					<nav class="footer__menu">
+						<ul class="footer__items">
+							<li class="footer__item">
+								<a href="#" class="footer__link">О нас</a>
+							</li>
+							<li class="footer__item">
+								<a href="#" class="footer__link">Услуги и цены</a>
+							</li>
+							<li class="footer__item">
+								<a href="#photo" class="footer__link">Фотоальбом</a>
+							</li>
+							<li class="footer__item">
+								<a href="#kontakt" class="footer__link">Контакты</a>
+							</li>
+						</ul>
+					</nav>
+
+					<div class="footer__btn-box">
+						<button class="footer__button ModOpen">Заказать звонок</button>
+					</div>
+				</div>
+				<div class="footer__bottom">
+					<div class="footer__personal">
+						<a href="#" class="footer__personal-link">
+							Соглашение на обработку персональных данных
+						</a>
+						<a href="#" class="footer__personal-link">Политика конфенденциальности</a>
+					</div>
+				</div>
+			</div>
+			<div class="year">2022</div>
+		</footer>
+
+		<div class="popup" id="popup">
+			<div class="popup__content">
+				<button class="popup__close">×</button>
+				<p class="popup__text"></p>
+			</div>
+		</div>
+
+		<div class="overlay"></div>
+
+		<div class="popupSimple" id="popupSimp">
+			<div class="popupSimple__content">
+				<button class="popupSimple__close" id="closePopup">×</button>
+				<h2 class="popupSimple__title">Записаться</h2>
+				<form action="" class="form" novalidate>
+					<div class="input__group">
+						<span class="input__error">Вводите цифры</span>
+						<label class="visually-hidden" for="username">Ваше имя</label>
+						<input
+							class="input__form input"
+							name="username"
+							id="username"
+							type="text"
+							placeholder="Ваше имя"
+						/>
+					</div>
+
+					<div class="input__group">
+						<span class="input__error">Вводите буквы</span>
+						<label class="visually-hidden" for="telefone">Ваш телефон</label>
+						<input
+							class="input__form input"
+							id="phone"
+							name="phone"
+							type="tel"
+							placeholder="Ваш телефон"
+							required
+						/>
+					</div>
+
+					<div class="form__button">
+						<button class="button__form button-def">Задать вопрос</button>
+					</div>
+
+					<div class="input__checkbox">
+						<input type="checkbox" id="checkbox" required />
+						<label for="checkbox">
+							Даю согласие на
+							<a href="#" class="input__link">обработку данных</a>
+						</label>
+					</div>
+				</form>
+			</div>
+		</div>
+
+		<script></script>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+		<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+		<script>
+			ymaps.ready(function () {
+				// Функция debounce
+				function debounce(func, wait) {
+					let timeout
+					return function executedFunction(...args) {
+						const later = () => {
+							clearTimeout(timeout)
+							func(...args)
+						}
+						clearTimeout(timeout)
+						timeout = setTimeout(later, wait)
+					}
+				}
+
+				// Функция для обновления центра карты
+				function updateMapCenter() {
+					var offsetLng = 0.007 // десктоп по долготе
+					var offsetLat = 0 // по умолчанию без смещения по широте
+
+					if (window.innerWidth < 1024 && window.innerWidth >= 768) {
+						offsetLng = 0.006 // планшет
+					}
+					if (window.innerWidth < 768 && window.innerWidth > 480) {
+						offsetLng = 0.005 // телефон
+					}
+					if (window.innerWidth <= 480) {
+						offsetLng = 0 // на маленьких экранах - без смещения по долготе
+						offsetLat = -0.0015 // смещаем карту вниз, чтобы метка оказалась выше
+					}
+
+					myMap.setCenter([48.038426 + offsetLat, 37.964474 - offsetLng])
+				}
+
+				// Инициализация карты
+				var offsetLng = 0.007
+				var offsetLat = 0
+
+				if (window.innerWidth < 1024 && window.innerWidth >= 768) {
+					offsetLng = 0.006
+				}
+				if (window.innerWidth < 768 && window.innerWidth > 480) {
+					offsetLng = 0.005
+				}
+				if (window.innerWidth <= 480) {
+					offsetLng = 0
+					offsetLat = -0.0015
+				}
+
+				var myMap = new ymaps.Map('yandex-map', {
+					center: [48.038426 + offsetLat, 37.964474 - offsetLng],
+					zoom: 16,
+					controls: ['zoomControl'],
+				})
+
+				var myPlacemark = new ymaps.Placemark(
+					[48.038426, 37.964475],
+					{
+						hintContent: 'Улица Ленина, 23',
+					},
+					{
+						iconLayout: 'default#image',
+						iconImageHref: 'images/icons/map_check.svg',
+						iconImageSize: [60, 60],
+						iconImageOffset: [-25, -60],
+					}
+				)
+
+				myMap.geoObjects.add(myPlacemark)
+
+				// Вешаем debounce на resize
+				window.addEventListener('resize', debounce(updateMapCenter, 250))
+			})
+		</script>
+	</body>
+</html>
