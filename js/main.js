@@ -1,3 +1,8 @@
+new WOW({
+	animateClass: 'animate__animated',
+	// Если нужно — можно задать класс по умолчанию
+}).init()
+
 let resizeTimer
 window.addEventListener('resize', () => {
 	document.body.classList.add('stop-transitions')

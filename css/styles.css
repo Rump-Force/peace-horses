@@ -3651,3 +3651,8 @@ img {
 	color: #363434;
 	margin-bottom: 20px;
 }
+
+.banner__text.animate__animated .animate__fadeInDown {
+	animation-duration: 5s;
+}
+
